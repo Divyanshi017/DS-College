@@ -1,0 +1,16 @@
+1. Statement
+2. Methodology
+3. dataset
+4. code
+5. input/output
+6. conclusion/discussion
+
+
+
+GROUP PROJECT
+
+in any language (python)
+
+report:
+at the end references after the all 6 points
+
